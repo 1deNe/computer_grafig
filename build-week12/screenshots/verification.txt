@@ -1,0 +1,9 @@
+PASS: Blend endpoints show different textures
+PASS: GPU mix midpoint matches image average within rounding
+PASS: Missing ActiveTexture at blend=0 samples pattern from unit 0
+PASS: Unbound unit experiments agree
+PASS: Missing texture at blend=1 gives a black cube
+PASS: Add and clamped add agree on normalized framebuffer
+PASS: Alpha logo changes the rendered cube
+PASS: Linear and smooth spatial transitions differ
+PASS: Rotated decal changes rendered orientation
