@@ -1,0 +1,4 @@
+/build/
+/build-wsl/
+/__pycache__/
+*.ppm
